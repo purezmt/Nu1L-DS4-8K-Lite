@@ -12,7 +12,7 @@
 
 左右摇杆可独立调节速度自适应滤波，默认值为 50。摇杆页的负 RC 使用体感同款二维前馈，腰射和开镜可分别启用。体感页保留独立的速度自适应滤波。
 
-[固件与配置器源码](https://github.com/purezmt/Nu1L-DS4-8K-Lite/releases/download/v0.2.33/Nu1L-DS4-v0.2.33-src.zip) · [SHA256 校验值](https://github.com/purezmt/Nu1L-DS4-8K-Lite/releases/download/v0.2.33/SHA256SUMS.txt)
+[SHA256 校验值](https://github.com/purezmt/Nu1L-DS4-8K-Lite/releases/download/v0.2.33/SHA256SUMS.txt)
 
 ## PCB
 
